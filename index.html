@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEIST LABS // Portfolio Matrix</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        :root {
+            --bg-black: #0A0A0A;
+            --text-white: #FFFFFF;
+            --accent-glow: #FF007F; 
+            --card-gray: #121212;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --font-display: 'Syne', sans-serif;
+            --font-body: 'Work Sans', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-black);
+            color: var(--text-white);
+            font-family: var(--font-body);
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .matrix-wrapper {
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            text-align: center;
+        }
+
+        /* AGENCY BRANDING */
+        .agency-header h1 {
+            font-family: var(--font-display);
+            font-size: 2.2rem;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+            line-height: 1;
+            margin-bottom: 6px;
+        }
+
+        .agency-header p {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.5;
+        }
+
+        .status-badge {
+            display: inline-block;
+            font-size: 0.55rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--accent-glow);
+            border: 1px solid var(--accent-glow);
+            padding: 4px 12px;
+            border-radius: 50px;
+            margin-top: 14px;
+            background: rgba(255, 0, 127, 0.05);
+        }
+
+        /* LINK DIRECTORY GRID */
+        .links-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .matrix-link {
+            display: block;
+            background: var(--card-gray);
+            border: 1px solid var(--border-subtle);
+            padding: 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--text-white);
+            text-align: left;
+            transition: all 0.2s ease;
+        }
+
+        .matrix-link:hover {
+            border-color: var(--accent-glow);
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, #121212 0%, #1a0812 100%);
+        }
+
+        .link-num {
+            font-size: 0.6rem;
+            font-weight: 600;
+            color: var(--accent-glow);
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .link-title {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            text-transform: uppercase;
+        }
+
+        .link-desc {
+            font-size: 0.75rem;
+            opacity: 0.6;
+            margin-top: 4px;
+            line-height: 1.4;
+        }
+
+        /* META INDUSTRIAL FOOTER */
+        .matrix-footer {
+            font-size: 0.6rem;
+            letter-spacing: 1px;
+            opacity: 0.4;
+            text-transform: uppercase;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="matrix-wrapper">
+        
+        <div class="agency-header">
+            <h1>Heist Labs</h1>
+            <p>Digital Architecture & Web Infrastructure</p>
+            <div class="status-badge">Production Matrix v1.0</div>
+        </div>
+
+        <div class="links-grid">
+
+            <a href="https://heistlabss.github.io/berlin-cafe/" target="_blank" class="matrix-link">
+                <span class="link-num">Cafe Website // 01</span>
+                <div class="link-title">Berlin Lounge</div>
+                <p class="link-desc">Late-night vinyl loops, high-contrast industrial typography, and interactive terminal scripts.</p>
+            </a>
+
+            <a href="https://heistlabss.github.io/sadie-flowers/" target="_blank" class="matrix-link">
+                <span class="link-num">Bouquet Shop Website // 02</span>
+                <div class="link-title">Sadie Flowers</div>
+                <p class="link-desc">Bespoke luxury botanical design system using organic masonry components and subscription frameworks.</p>
+            </a>
+
+            <a href="https://heistlabss.github.io/gym-site-2/" target="_blank" class="matrix-link">
+                <span class="link-num">Gym Website 1  // 03</span>
+                <div class="link-title">MATRIX CORE GYM // Gym Pro</div>
+                <p class="link-desc">High-end fitness architecture utilizing ultra-clean contrast grid blocks for conversion tracking.</p>
+            </a>
+
+            <a href="https://heistlabss.github.io/gym-site-1/" target="_blank" class="matrix-link">
+                <span class="link-num">Gym Website 2 // 04</span>
+                <div class="link-title">IRON SYNDICATE GYM // Fitness Portal</div>
+                <p class="link-desc">Aggressive, dark-mode raw power aesthetic crafted for intense athletic branding loops.</p>
+            </a>
+
+        </div>
+
+        <div class="matrix-footer">
+            HEIST LABS CORE SYSTEMS ©2026<br>
+            BUILT VIA CUSTOM CODED INFRASTRUCTURE
+        </div>
+
+    </div>
+
+</body>
+</html>
